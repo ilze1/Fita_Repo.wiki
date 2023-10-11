@@ -1,4 +1,4 @@
-# WIKI DONE 
+# GRUPA1 DONE  
 ### Izveidots git repozitorijs: Fita_Repo
 
 ### Izveidota infrastruktūra:
