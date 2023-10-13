@@ -1,4 +1,4 @@
-# Grupas1 DONE lapa  
+# Grupas_1 DONE lapa  
 ### Izveidots git repozitorijs: Fita_Repo
 
 ### Izveidota infrastruktūra:
