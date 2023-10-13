@@ -1,4 +1,3 @@
-# Grupa_1 DONE   
 ### Izveidots git repozitorijs: Fita_Repo
 
 Projekta uzdevumu izpildes statuss pieejams [Fita_Repo ReadMe datnē](https://github.com/ilze1/Fita_Repo#readme).
