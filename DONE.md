@@ -26,3 +26,9 @@ S3:
 
 4c6c69b077e8   springcommunity/spring-framework-petclinic:latest   "java -jar /usr/loca…"   13 minutes ago   Up 13 minutes   0.0.0.0:8080->8080/tcp, :::8080->8080/tcp   keen_lamport
 ![image](https://github.com/ilze1/Fita_Repo/assets/141839423/d95b0f0a-379e-4577-b0ab-bea55b8cd62a)
+
+
+### Docker Hub
+![image](https://github.com/ilze1/Fita_Repo/assets/141839423/022387da-67c4-4705-8c89-0970ad2bfd16)
+
+
