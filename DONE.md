@@ -8,11 +8,11 @@ Projekta dokumentācija pieejama Fita_Repo WIKI lapā [DOCUMENTATION](https://gi
 ### Izveidota infrastruktūra:
 
 EC2: 
-* Grupa1_pub_instance 
-* Grupa1_priv_instance 
+* Public instance EC2 
+* Private instance EC2
 
 S3:
-* fita-test-group1
+* grupa1-dev-bucket-s3
 
 #### *Infrastruktūras shēma*
 
