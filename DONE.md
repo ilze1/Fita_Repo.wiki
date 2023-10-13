@@ -4,6 +4,7 @@ Projekta uzdevumu izpildes statuss pieejams [Fita_Repo ReadMe datnē](https://gi
 
 Projekta dokumentācija pieejama Fita_Repo WIKI lapā [DOCUMENTATION](https://github.com/ilze1/Fita_Repo/wiki/DOCUMENTATION).
 
+
 ### Izveidota infrastruktūra:
 
 EC2: 
