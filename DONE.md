@@ -1,7 +1,8 @@
 ### Izveidots git repozitorijs: Fita_Repo
 
 Projekta uzdevumu izpildes statuss pieejams [Fita_Repo ReadMe datnē](https://github.com/ilze1/Fita_Repo#readme).
-Projekta dokumentācija pieejama Fita_Repo WIKI lapā [DOCUMENTATION] (https://github.com/ilze1/Fita_Repo/wiki/DOCUMENTATION).
+
+Projekta dokumentācija pieejama Fita_Repo WIKI lapā [DOCUMENTATION](https://github.com/ilze1/Fita_Repo/wiki/DOCUMENTATION).
 
 ### Izveidota infrastruktūra:
 
