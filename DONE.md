@@ -15,7 +15,7 @@ S3:
 * grupa1-dev-bucket-s3
 
 #### *Infrastruktūras shēma*
-![image](https://github.com/ilze1/Fita_Repo/assets/141839423/2b317c21-bbd5-47c0-8d9b-15fe448b6275)
+![image](https://github.com/ilze1/Fita_Repo/assets/141839423/e2f0c3fa-34fa-4bcb-b7b7-602912da19d3)
 
 ### Petclinic un IP:
 
